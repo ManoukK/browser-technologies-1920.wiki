@@ -16,11 +16,9 @@ Verrassend genoeg deed de print knop het ook. Wat je dan uitprint is wel groter 
 
 > Mozilla/5.0 (Mobile; Windows Phone 8.1; Android 4.0; ARM; Trident/7.0; Touch; rv:11.0; IEMobile/11.0; NOKIA; Lumia 620) like iphone OS 7_0_3 Mac OS X AppleWebKit/537 (KHTML, like Gecko) Mobile Safari/537
 
-Op de Nokia kreeg ik helemaal geen styling te zien. Niks van css en javascript wel ingeladen waardoor de website gewoon zwart witte tekst was. Hierdoor was de tekst ook niet mooi leesbaar omdat het met styling en procenten het kleiner was geworden. De afbeeldingen die ik in mijn html had gezet kreeg ik wel te zien maar de afbeeldingen die ik in css had gezet werden niet getoond want heel css werd niet getoond. 
+Op de Nokia zag je eigenlijk helemaal geen styling. Behalve de schuine tekst styling en dat het smaller was omdat ik dat zo had gemaakt voor op de laptop. Het is gek om te zien dat bijna geen elke css werkt in de browser. Ook de interactie en de animaties deden het niet. Javascript werd ook niet in geladen. Dit zorgde ervoor dat ik de articles van de boeken niet kon bekijken. Omdat ik deels content via javascript heb gerenderd (buiten de api om) miste ik ook die teksten. Dit zou eigenlijk niet mogen. 
 
-Ook de print knop deed het niet. Dit gebeurd ook met css dus het is eigenlijk wel logisch dat het niet werkt. 
-
-Hier zie je hoe mijn website reageert op een klein device in een oude browser. 
+Hier zie je dat er minimale styling op de website zit. De afbeeldingen die ik via html inlaad worden wel getoond. De rest van de afbeeldingen krijg je niet te zien op de site. De print knop kon ik helaas ook niet gebruiken. 
 
 ![photo_2020-03-12_14-07-19](https://user-images.githubusercontent.com/45541885/76524821-09fbda00-646b-11ea-81eb-8b728f0e3aa6.jpg)
 
@@ -29,6 +27,16 @@ Hier zie je hoe mijn website reageert op een klein device in een oude browser.
 ### De iPod touch
 > You are using Safari on an Apple iPod touch running iOS 6.1.3
 
-> Mozilla/5.0 (iPod; 
+> Mozilla/5.0 (iPod; CPU iPhone OS 6_1_3 like Mac OS X) AppleWebKit/536.26 (KHTML, like Gecko) Version/6.0 Mobile 10B329 Safari/8536.25
+
+Op de iPod kreeg ik helemaal geen styling te zien. Niks van css en javascript werd ingeladen waardoor de website gewoon zwart witte tekst was. De afbeeldingen die ik in mijn html had gezet kreeg ik wel te zien maar de afbeeldingen die ik in css had gezet werden niet getoond want heel css werd niet getoond. 
+
+Ook de print knop deed het niet. Dit gebeurd ook met css dus het is eigenlijk wel logisch dat het niet werkt. 
+
+Hier zie je hoe mijn website reageert op een klein device in safari. 
+
+![photo_2020-03-12_14-07-12](https://user-images.githubusercontent.com/45541885/76526491-e2f2d780-646d-11ea-8580-0efd4896b48c.jpg)
+
+![photo_2020-03-12_14-07-10](https://user-images.githubusercontent.com/45541885/76526498-e5553180-646d-11ea-8bba-d6a742ab79e3.jpg)
 
 # Browsers (op mijn laptop)
