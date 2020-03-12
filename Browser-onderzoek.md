@@ -57,10 +57,14 @@ In Firefox zie ik alles en doet het alles. De styling is zoals het hoort en java
 
 De animaties en interactie doet het voor de rest ook prima. 
 
+![Schermafbeelding 2020-03-12 om 15 14 12](https://user-images.githubusercontent.com/45541885/76533502-7af5be80-6478-11ea-82c1-ba3cee252ecc.png)
+
 ### Safari
 In Safari merk ik dat er wat "extra" css regels zijn toegevoegd. De tekst in de print button word wit zodra ik erop klik. Dit heb ik niet ingesteld in mijn css. Ook is die button niet sticky. In Chrome en Firefox wel. Voor de rest werkt alles wel prima. Animaties doen het. De api laad in en ik krijg alle content te zien, ook wat in javascript zit. 
 
 Alleen ik merk bijvoorbeeld met de print button dat sommige dingen een andere styling heeft. Hier moet je wel opletten als je een website gaat bouwen. 
+
+Ik kon helaas geen screenshot maken van de button. 
 
 ### Brave
 In Brave doet alles het heel goed. Ik zie geen styling die door de browser word toegevoegd en alle css en javascript doet ht prima. Ik mis geen content dus dat is fijn. 
