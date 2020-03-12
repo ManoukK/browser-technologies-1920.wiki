@@ -20,9 +20,10 @@ Op de Nokia zag je eigenlijk helemaal geen styling. Behalve de schuine tekst sty
 
 Hier zie je dat er minimale styling op de website zit. De afbeeldingen die ik via html inlaad worden wel getoond. De rest van de afbeeldingen krijg je niet te zien op de site. De print knop kon ik helaas ook niet gebruiken. 
 
-![photo_2020-03-12_14-07-19](https://user-images.githubusercontent.com/45541885/76524821-09fbda00-646b-11ea-81eb-8b728f0e3aa6.jpg)
+![photo_2020-03-12_14-07-19](https://user-images.githubusercontent.com/45541885/76526636-264d4600-646e-11ea-9850-7ab9758dd78b.jpg)
 
-![photo_2020-03-12_14-07-17](https://user-images.githubusercontent.com/45541885/76524828-0c5e3400-646b-11ea-905e-63983a68999c.jpg)
+![photo_2020-03-12_14-07-17](https://user-images.githubusercontent.com/45541885/76526647-28afa000-646e-11ea-9dc1-63d1f992484b.jpg)
+
 
 ### De iPod touch
 > You are using Safari on an Apple iPod touch running iOS 6.1.3
