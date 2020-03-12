@@ -36,8 +36,8 @@ Ook de print knop deed het niet. Dit gebeurd ook met css dus het is eigenlijk we
 
 Hier zie je hoe mijn website reageert op een klein device in safari. 
 
-![photo_2020-03-12_14-07-12](https://user-images.githubusercontent.com/45541885/76526491-e2f2d780-646d-11ea-8580-0efd4896b48c.jpg)
+![photo_2020-03-12_14-07-12](https://user-images.githubusercontent.com/45541885/76526710-40872400-646e-11ea-8b50-d3a04f58e970.jpg)
 
-![photo_2020-03-12_14-07-10](https://user-images.githubusercontent.com/45541885/76526498-e5553180-646d-11ea-8bba-d6a742ab79e3.jpg)
+![photo_2020-03-12_14-07-10](https://user-images.githubusercontent.com/45541885/76526713-4250e780-646e-11ea-84e9-8479bf008390.jpg)
 
 # Browsers (op mijn laptop)
