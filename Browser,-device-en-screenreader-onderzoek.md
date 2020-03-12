@@ -73,3 +73,6 @@ In Brave doet alles het heel goed. Ik zie geen styling die door de browser word 
 Ik merkte niet echt problemen bij de verschillende browsers. Het enige wat ik merkte was dat Safari andere styling toepast dan de andere browsers. Of ten minste eigen styling wat ik kon zien waarschijnlijk hebben de andere browsers ook eigen standaard styling alleen heb ik daaroverheen gestyled. 
 
 # Screenreader
+Ik vond de screenreader wel even wennen om ermee te werken. Ik kwam er ook snel achter dat mijn website er helemaal niet geschikt voor is. Zo had ik bijvoorbeeld een a linkje in een p staan en dan zegt de screenreader ook tussendoor koppeling... Ikzelf vind dat niet prettig luisteren. Ook had ik dat de screenreader elke enter voorlas in plaats van het hele stukje tekst, wat ik verwachtte. De labels worden niet gezien als buttons waardoor er content gemist word. De labels worden wel voorgelezen maar hebben verder geen toegevoegde waarde als je er niet op kan klikken. 
+
+De screenreader heeft ook veel moeite op alle articles met boeken erin voor te lezen. Ik vermoed dat het komt omdat die content uit de api komt. Ook liep mijn screenreader vast op het typeveld waar je niet op ender kon drukken met het toetsenbord. Dat is ook niet zo slim van mij. 
