@@ -72,3 +72,4 @@ In Brave doet alles het heel goed. Ik zie geen styling die door de browser word 
 ### Conclusie 
 Ik merkte niet echt problemen bij de verschillende browsers. Het enige wat ik merkte was dat Safari andere styling toepast dan de andere browsers. Of ten minste eigen styling wat ik kon zien waarschijnlijk hebben de andere browsers ook eigen standaard styling alleen heb ik daaroverheen gestyled. 
 
+# Screenreader
