@@ -11,6 +11,8 @@ Het laden van de api duurde wel wat langer dan op mijn computer maar dat was nie
 
 Verrassend genoeg deed de print knop het ook. Wat je dan uitprint is wel groter dan als je het print via de laptop. 
 
+Hover animaties deden het helaas niet want ik had in mijn code geen rekening gehouden met touch interactie. 
+
 ### De Nokia mobiel
 > You are using Mobile Internet Explorer 11.0 on a Nokia Lumia 620 running Windows Phone 8.1
 
@@ -40,4 +42,29 @@ Hier zie je hoe mijn website reageert op een klein device in safari.
 
 ![photo_2020-03-12_14-07-10](https://user-images.githubusercontent.com/45541885/76526713-4250e780-646e-11ea-84e9-8479bf008390.jpg)
 
+### Hoe kan ik deze problemen oplossen?
+De website moet in ieder geval zo gemaakt worden dat alle content beschikbaar is ook zonder css en javascript. Dat is mijn mijn website nu niet het geval. Ik render ook html content met javascript wat niet met de api te maken heeft. Dat is niet handig. 
+
+Ook is het fijn voor de gebruiker om een foutmelding te krijgen dat de api niet geladen kan worden. Ik weet wat er op de site moet staan maar als iemand dat niet weet dan is het eigenlijk een hele gekke website. 
+
 # Browsers (op mijn laptop)
+
+### Chrome 
+Op Chrome heb ik mijn browser gemaakt en getest waardoor het werkt zoals ik het wil. Daarom wil ik 3 andere kiezen om ECHT te testen. Hierna zal ik wel Chrome gebruiken om de screenreader te testen en de 8 features te testen. 
+
+### Firefox 
+In Firefox zie ik alles en doet het alles. De styling is zoals het hoort en javascript doet het ook prima! Ook met responsive doet alles het prima. Ik merk dat Firefox wel kleiner kan schalen dan Chrome. Wanneer het scherm erg klein word breekt mijn site op sommige plekken. 
+
+De animaties en interactie doet het voor de rest ook prima. 
+
+### Safari
+In Safari merk ik dat er wat "extra" css regels zijn toegevoegd. De tekst in de print button word wit zodra ik erop klik. Dit heb ik niet ingesteld in mijn css. Ook is die button niet sticky. In Chrome en Firefox wel. Voor de rest werkt alles wel prima. Animaties doen het. De api laad in en ik krijg alle content te zien, ook wat in javascript zit. 
+
+Alleen ik merk bijvoorbeeld met de print button dat sommige dingen een andere styling heeft. Hier moet je wel opletten als je een website gaat bouwen. 
+
+### Brave
+In Brave doet alles het heel goed. Ik zie geen styling die door de browser word toegevoegd en alle css en javascript doet ht prima. Ik mis geen content dus dat is fijn. 
+
+### Conclusie 
+Ik merkte niet echt problemen bij de verschillende browsers. Het enige wat ik merkte was dat Safari andere styling toepast dan de andere browsers. Of ten minste eigen styling wat ik kon zien waarschijnlijk hebben de andere browsers ook eigen standaard styling alleen heb ik daaroverheen gestyled. 
+
