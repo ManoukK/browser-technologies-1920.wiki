@@ -18,8 +18,17 @@ Verrassend genoeg deed de print knop het ook. Wat je dan uitprint is wel groter 
 
 Op de Nokia kreeg ik helemaal geen styling te zien. Niks van css en javascript wel ingeladen waardoor de website gewoon zwart witte tekst was. Hierdoor was de tekst ook niet mooi leesbaar omdat het met styling en procenten het kleiner was geworden. De afbeeldingen die ik in mijn html had gezet kreeg ik wel te zien maar de afbeeldingen die ik in css had gezet werden niet getoond want heel css werd niet getoond. 
 
+Ook de print knop deed het niet. Dit gebeurd ook met css dus het is eigenlijk wel logisch dat het niet werkt. 
+
+Hier zie je hoe mijn website reageert op een klein device in een oude browser. 
+
 ![photo_2020-03-12_14-07-19](https://user-images.githubusercontent.com/45541885/76524821-09fbda00-646b-11ea-81eb-8b728f0e3aa6.jpg)
 
 ![photo_2020-03-12_14-07-17](https://user-images.githubusercontent.com/45541885/76524828-0c5e3400-646b-11ea-905e-63983a68999c.jpg)
+
+### De iPod touch
+> You are using Safari on an Apple iPod touch running iOS 6.1.3
+
+> Mozilla/5.0 (iPod; 
 
 # Browsers (op mijn laptop)
