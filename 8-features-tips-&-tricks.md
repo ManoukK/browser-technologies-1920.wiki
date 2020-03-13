@@ -54,3 +54,7 @@ font-family: Arial, Helvetica, sans-serif;
 - Local storage kan uitgelezen worden door externe scripts. 
 - We kunnen er volgens mij hier verder niet veel aan doen. 
 
+### Dit zijn de bevindingen uit mijn groepje
+Ik heb meer bevindingen in mijn eigen lijstje toegevoegd toen we het met de klas gingen bespreken. 
+
+![photo_2020-03-13_10-54-53](https://user-images.githubusercontent.com/45541885/76610380-1b9bbb00-6519-11ea-8d8b-49d6366cde7c.jpg)
