@@ -1,3 +1,5 @@
+> Link naar het artikel: https://alistapart.com/article/understandingprogressiveenhancement/
+
 In het artikel worden twee manieren van coderen uitgelicht waarvan er een progressive enhancement is. Hier gaat de schrijver en ook dieper op in maar ik wil kort ook even de andere manier opschrijven. 
 
 ### Graceful degradation perspectief
