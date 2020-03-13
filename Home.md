@@ -3,7 +3,7 @@
 ## Week 1 
 ### Artikelen 
 - [1. Everybody has javascript, right?](https://github.com/ManoukK/browser-technologies-1920/wiki/Artikel-1:-Everybody-has-javascript,-right%3F)
-- [2. The web I want](https://github.com/ManoukK/browser-technologies-1920/wiki/Artikel-1:-The-web-I-want)
+- [2. The web I want](https://github.com/ManoukK/browser-technologies-1920/wiki/Artikel-2:-The-web-I-want)
 - [3. Understanding progressive enhancement](https://github.com/ManoukK/browser-technologies-1920/wiki/Understanding-progressive-enhancement)
 
 ### Onderzoeken
