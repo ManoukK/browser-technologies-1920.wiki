@@ -1,5 +1,3 @@
-# Geen muis of trackpad
-
 ## Welke problemen veroorzaakt het?
 Als iemand niet door jouw site kan navigeren via toetsenbord zorgt dit ervoor dat jouw content op de site (bijna) niet beschikbaar is voor diegene. 
 
