@@ -7,6 +7,8 @@
 - [3. Understanding progressive enhancement](...)
 
 ### Onderzoeken
+- [Onderzoek: geen muis of trackpad](https://github.com/ManoukK/browser-technologies-1920/wiki/Onderzoek:-Geen-muis-of-trackpad)
+- [Langzaam internet]()
 - [Browser, device en screenreader onderzoek](...)
 - [De 8 features testen](...)
 
