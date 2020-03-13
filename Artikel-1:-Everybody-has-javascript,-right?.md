@@ -1,3 +1,5 @@
+> Link naar het artikel: https://kryogenix.org/code/browser/everyonehasjs.html
+
 Ik heb uit dit artikel de belangrijkste en interessantste punten op geschreven. Het zijn meer punten waar je vaak als developer niet bij stil staat maar wat wel kan gebeuren met jouw website. 
 
 - Ads kunnen via wifi ingeladen worden ook al heb jij dat zo niet gemaakt of bedoelt. 
