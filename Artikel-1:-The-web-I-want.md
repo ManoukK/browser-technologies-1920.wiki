@@ -1,3 +1,5 @@
+> Link naar het artikel: https://dev.to/quii/the-web-i-want-43o
+
 Hoe ga je om met javascript in jouw websites en wat heeft javascript voor effect op het web?
 
 - Javascript is heel nadelig als je sloom internet hebt. 
