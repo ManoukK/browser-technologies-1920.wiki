@@ -7,3 +7,5 @@
 - [3. Understanding progressive enhancement](...)
 
 ### Onderzoeken
+- [Browser, device en screenreader onderzoek](...)
+- [De 8 features testen](...)
