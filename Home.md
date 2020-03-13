@@ -9,3 +9,6 @@
 ### Onderzoeken
 - [Browser, device en screenreader onderzoek](...)
 - [De 8 features testen](...)
+
+### Notities 
+- [8 features tips & tricks](https://github.com/ManoukK/browser-technologies-1920/wiki/8-features-tips-&-tricks)
