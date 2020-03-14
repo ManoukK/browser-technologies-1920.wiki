@@ -85,3 +85,8 @@ Als ik deze twee uitzet krijgen we precies hetzelfde probleem als dat javascript
 
 ### Hoe kan ik dit verbeteren?
 Eigenlijk niet zo veel. Behalve de punten toepassen die ik onder "geen javascript" heb beschreven. 
+
+# Als ik meer tijd en budget had voor dit project 
+Een todo lijstje met alle punten die ik hierboven heb behandeld voor als ik meer tijd en budget had. 
+
+- [ ] test
