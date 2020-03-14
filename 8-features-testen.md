@@ -89,4 +89,12 @@ Eigenlijk niet zo veel. Behalve de punten toepassen die ik onder "geen javascrip
 # Als ik meer tijd en budget had voor dit project 
 Een todo lijstje met alle punten die ik hierboven heb behandeld voor als ik meer tijd en budget had. 
 
-- [ ] test
+- [ ] Andere kleurenpalet gebruiken. Een kleurenpalet waarbij elke kleur een goed contrast heeft en past met elk soort kleurenblind type. 
+- [ ] Alt teksten zetten op afbeeldingen. Ook als deze in javascript worden gerenderd. 
+- [ ] Geen knoppen gebruiken met alleen maar een afbeelding.
+- [ ] Een width en een height aan afbeeldingen geven om popcorn effecten te voorkomen. 
+- [ ] Focus niet in css weghalen en kiezen of ik de default styling ga gebruiken of een eigen styling voor gefocuste elementen ga maken. 
+- [ ] Geen labels gebruiken als buttons. Deze een tabindex meegeven (liever niet) of gebruik maken van het input die erbij hoort. Als beide niet kunnen moet ik kijken of ik gebruik kan maken van buttons of a-linkjes. 
+- [ ] Tijdens het laden van de website/api een skeleton UI laten zien. Als dat niet lukt kan ik gebruik maken van een laad icoontje. 
+- [ ] Belangrijkste content laten zien ook als javascript uit staat. Er zit nog het een en ander in javascript wat ook in html kan staan. 
+- [ ] Gebruik maken van noscript als iemand geen javascript heeft en dan een tweede pagina laten zien die wel de tips en tricks laat zien maar geen boeken. 
