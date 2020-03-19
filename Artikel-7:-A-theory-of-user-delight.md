@@ -16,6 +16,6 @@ Er zijn 2 types van delight die gebruikers ervaren:
 #### Deep delight 
 - Is pas behaald wanneer alle behoeftes van de gebruiker samen komen. 
 - Best te behalen met:
-- - Streamlined workflow
-- - Reduced pain points
+  - Streamlined workflow
+  - Reduced pain points
 - Product/site die werkt zoals de gebruiker verwacht 
