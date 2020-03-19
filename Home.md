@@ -14,3 +14,11 @@
 
 ### Notities 
 - [8 features tips & tricks](https://github.com/ManoukK/browser-technologies-1920/wiki/8-features-tips-&-tricks)
+
+## Week 2
+### Artikelen 
+- [1. HTML: The Inaccessible Parts]()
+- [2. Accessibility Through Semantic HTML]()
+- [3. The Role of Enhancement in Web Design]()
+- [4. A Theory of User Delight]()
+- [5. The accessibility mindset]()
