@@ -3,7 +3,7 @@
 In het artikel kwamen er 2 tips naar voren die ik heel interessant vond en die ik graag wil onthouden. 
 
 ### checkbox
-Zet de input in de label. Zou krijg je een veel grotere range/focus. 
+Zet de input in de label. Vervolgens zet je de label op display: block en krijg je een veel grotere range/focus. 
 ```html
 <label> 
 	<input> 
