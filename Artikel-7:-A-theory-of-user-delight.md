@@ -1,3 +1,5 @@
+> Link naar het artikel: https://www.nngroup.com/articles/theory-user-delight/
+
 ### User needs 
 1. Functional 
 2. Reliable
