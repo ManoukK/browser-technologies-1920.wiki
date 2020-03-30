@@ -17,7 +17,7 @@
 
 ## Week 2
 ### Artikelen 
-- [4. HTML: The Inaccessible Parts]()
+- [4. HTML: The Inaccessible Parts](https://github.com/ManoukK/browser-technologies-1920/wiki/Artikel-4:-HTML:-the-inaccessible-parts)
 - [5. Accessibility Through Semantic HTML](https://github.com/ManoukK/browser-technologies-1920/wiki/Artikel-5:-Accessibility-through-semantic-html)
 - [6. The Role of Enhancement in Web Design](https://github.com/ManoukK/browser-technologies-1920/wiki/Artikel-6:-the-role-of-enhancement-in-web-design)
 - [7. A Theory of User Delight](https://github.com/ManoukK/browser-technologies-1920/wiki/Artikel-7:-A-theory-of-user-delight)
