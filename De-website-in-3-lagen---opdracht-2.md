@@ -20,6 +20,10 @@ Omdat ik paars gebruikte voor de focus heb ik dezelfde kleur ook toegepast op de
 
 ![Schermafbeelding 2020-03-30 om 20 27 04](https://user-images.githubusercontent.com/45541885/77950541-ed63fc80-72c8-11ea-843c-bc013c78af30.png)
 
+![Schermafbeelding 2020-03-30 om 20 57 09](https://user-images.githubusercontent.com/45541885/77950681-2308e580-72c9-11ea-9569-fb61c30ac60b.png)
+
+![Schermafbeelding 2020-03-30 om 20 57 20](https://user-images.githubusercontent.com/45541885/77950823-65322700-72c9-11ea-8ef7-ac340c026bcf.png)
+
 ## Pleasurable
 Met javascript kan je nu via de button de url link gelijk opslaan zonder dat je iets moet copy pasten. Super handig maar zonder deze feature kan je dit doel nog steeds bereiken door gewoon de url van de browser op te slaan. 
 
