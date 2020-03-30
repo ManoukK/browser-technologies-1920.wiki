@@ -5,7 +5,11 @@ De kleuren heb ik zo uitgekozen dat het goed in contrast staat met elkaar. Mijn 
 
 Ik gebruik nooit geel op paars of andersom want dan is het moeilijk lezen. Letters maak ik of zwart (als de achtergrond geel is) of wit (als de achtergrond zwart is. Als de knoppen paars worden omdat daar de focus ligt, maak ik de tekst wit voor meer contrast.
 
-Tijdens mijn kleurenblinden test kwamen de kleuren goed naar voren. De tekst bleef leesbaar en elementen bleven opvallend omdat het gebeurd bij een actie en het vrij groot in beeld is. 
+Tijdens mijn kleurenblinden test kwamen de kleuren goed naar voren op 1 na. Als je kleurenblind voor blauw bent (Tritanopia) dan word paars moeilijker te zien. De tekst bleef leesbaar en elementen bleven opvallend omdat het gebeurd bij een actie en het vrij groot in beeld is. Alleen dit kan misschien voor een iets mindere ervaring zorgen. 
+
+Hier zou de border om de input en label paars moeten zijn maar het heeft nu een bijna witte kleur. 
+
+![Schermafbeelding 2020-03-30 om 19 46 16](https://user-images.githubusercontent.com/45541885/77944520-68281a00-72bf-11ea-8f04-fd1c505a0b64.png)
 
 ## 2. Afbeeldingen uit
 In mijn website maak ik eigenlijk bijna geen gebruik van afbeeldingen. Ik heb op het laatst gekozen om nog een feestelijke svg te plaatsen. Dit is gewoon een inline SVG. Voor screenreaders kan ik een SVG ook een titel geven die wordt voorgelezen aan de gebruiker. Dit heb ik gevonden op css tricks. Dit heb ik ook toegepast zodat gebruikers geen content missen. 
