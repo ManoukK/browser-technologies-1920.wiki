@@ -22,3 +22,7 @@
 - [6. The Role of Enhancement in Web Design](https://github.com/ManoukK/browser-technologies-1920/wiki/Artikel-6:-the-role-of-enhancement-in-web-design)
 - [7. A Theory of User Delight](https://github.com/ManoukK/browser-technologies-1920/wiki/Artikel-7:-A-theory-of-user-delight)
 - [8. The accessibility mindset](https://github.com/ManoukK/browser-technologies-1920/wiki/Artikel-8:-The-accessibility-mindset)
+
+## Week 2
+- [9. Progressive enhancement and data visualizations](https://github.com/ManoukK/browser-technologies-1920/wiki/Artikel-9:-Progressive-enhancement-and-data-visualizations)
+- [10. ]()
