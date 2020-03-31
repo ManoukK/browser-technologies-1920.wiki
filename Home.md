@@ -23,6 +23,7 @@
 - [7. A Theory of User Delight](https://github.com/ManoukK/browser-technologies-1920/wiki/Artikel-7:-A-theory-of-user-delight)
 - [8. The accessibility mindset](https://github.com/ManoukK/browser-technologies-1920/wiki/Artikel-8:-The-accessibility-mindset)
 
-## Week 2
+## Week 3
+### Artikelen 
 - [9. Progressive enhancement and data visualizations](https://github.com/ManoukK/browser-technologies-1920/wiki/Artikel-9:-Progressive-enhancement-and-data-visualizations)
 - [10. Make the web work for everyone](https://github.com/ManoukK/browser-technologies-1920/wiki/Artikel-10:-Make-the-web-work-for-everyone)
