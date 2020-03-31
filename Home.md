@@ -25,4 +25,4 @@
 
 ## Week 2
 - [9. Progressive enhancement and data visualizations](https://github.com/ManoukK/browser-technologies-1920/wiki/Artikel-9:-Progressive-enhancement-and-data-visualizations)
-- [10. ]()
+- [10. Make the web work for everyone](https://github.com/ManoukK/browser-technologies-1920/wiki/Artikel-10:-Make-the-web-work-for-everyone)
