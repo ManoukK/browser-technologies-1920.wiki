@@ -1,3 +1,5 @@
+> Link naar het artikel: https://hacks.mozilla.org/2016/07/make-the-web-work-for-everyone/
+
 #### Wat kan problemen veroorzaken wat betreft toegankelijkheid?
 - Je code heeft geen polyfills en fallbacks voor als iets niet ondersteund wordt in de browser. 
 - Je code heeft (veel) nieuwe features die (bijna) nergens worden ondersteund. 
