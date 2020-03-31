@@ -111,7 +111,25 @@ Daarom heb ik besloten om ook als feedback mee te geven dat de achtergrond van d
 Ik kon geen screenshot maken van mijn oplossing dus zou je het zelf even moeten testen in mijn website. 
 
 ### Animaties 
-Animation-name, animation-duration, animation-fill-mode en keyframes worden op hele oude browsers niet ondersteunt deze properties gebruik ik alleen voor de animatie tussen de pagina’s door en zonder deze animatie kan de gebruiker gewoon doorgaan met het invullen van het formulier. De meeste websites maken geen gebruik van dit soort animaties waardoor de gebruiker het ook niet zal missen als diegene het dan ook niet te zien krijgt. Dit is een mooie enhancement voor als de gebruiker een moderne  browser gebruikt. 
+Animation-name, animation-duration, animation-fill-mode en keyframes worden op hele oude browsers niet ondersteunt deze properties gebruik ik alleen voor de animatie tussen de pagina’s door en zonder deze animatie kan de gebruiker gewoon doorgaan met het invullen van het formulier. De meeste websites maken geen gebruik van dit soort animaties waardoor de gebruiker het ook niet zal missen als diegene het dan ook niet te zien krijgt. Dit is een mooie enhancement voor als de gebruiker een moderne browser gebruikt. 
+
+Ik heb er daarom voor gekozen om deze feature in een @supports te zetten: 
+```
+@supports (animation-duration: 1500ms){
+    .show {
+        animation-name: open;
+        animation-duration: 1500ms;
+        animation-fill-mode: forwards;
+    }
+    
+    .hide {
+        animation-name: close;
+        animation-duration: 1500ms;
+        animation-fill-mode: forwards;
+    }
+}
+```
+Nu kan het veilig getoond worden als deze feature word ondersteunt door de browser. Ik heb gekozen om te kijken naar de animation-duration omdat deze in 1 extra browser niet werd ondersteunt. 
 
 - Animation-name browser ondersteuning https://caniuse.com/#search=Animation-name
 - Animation-duration browser ondersteuning https://caniuse.com/#search=animation-duration
