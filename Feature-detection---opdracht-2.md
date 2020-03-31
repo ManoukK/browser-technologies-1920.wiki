@@ -148,7 +148,7 @@ Als je dat wel zou willen wordt er aangeraden om dat in jquery en een framework 
 ### Execcommand 
 Dit gebruik ik om ervoor te zorgen dat gebruikers met een knop de url kunnen kopieren. Het wordt op veel browsers ondersteunt behalve Firefox 8 of lager, Safari 4.1 of lager, alle Opera mini’s en Android browser 4 of lager. Voor deze browsers heb ik niet echt een fallback geschreven maar een functie dat als het niet ondersteunt wordt dat de copy knop niet beschikbaar is. Op deze manier missen gebruikers de enhancement feature niet maar staat er wel in de tekst dat ze de url kunnen kopieren. 
 ```
-if (false == document.execCommand('copy')) {
+if (document.execCommand('copy') == false) {
     document.getElementById("urllink").style.display = "none";
     document.getElementById("buttonClickUrl").style.display = "none";
 }
