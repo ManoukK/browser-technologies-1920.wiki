@@ -57,6 +57,16 @@ input[type=submit]:focus {
 
 Helaas kan ik dit handige trucje niet gebruiken en dus maak ik classes aan want die worden wel ondersteunt op elke browser. 
 
+Dan maar op deze manier: 
+```
+.typeSubmit:focus {
+    border-style: none;
+    background-color: #b71cf9;
+    background-color: var(--paars);
+    color: #fff;
+    color: var(--wit);
+}
+```
 - CSS3 selectors browser ondersteuning https://caniuse.com/#search=CSS3%20selectors
 - Classes in css browser ondersteuning https://caniuse.com/#search=class%20css
 
